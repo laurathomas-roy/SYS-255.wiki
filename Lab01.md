@@ -1,8 +1,11 @@
+# Lab Summary
+In this lab, we were introduced to VMware Vsphere, and began to make a small enterprise network. This lab focused specifically on configuring my network's LAN to make it unique to my own personally configured Windows 10 workstation. As well as this, we configured the workstation to access the internet via firewall, specifically pfSense.
+
 # Important Terms
 * WAN: Wide Area Network, connects smaller networks (ex LANs)
 * LAN: Local Area Network, group of devices in same location. Allows devices to communicate
 * default gateway: device, usually a router, that allows access to other networks
-* pfSense: free/open-source firewall and router
+* pfSense: free/open-source firewall, router, and default gateway
 
 # Network Configurations on vCenter
 To do this lab, I had to change the configuration of my VM to assign the first network adapter to WAN and the second to LAN. I achieved this by going to Actions > Edit Settings... > Virtual Hardware. Then, I changed Network Adapter 1 to WAN and added a new device (Network Adapter 2) and set it to LAN. This was done on my fw01 VM.
