@@ -8,7 +8,7 @@ In this lab, we were introduced to VMware Vsphere, and began to make a small ent
 * pfSense: free/open-source firewall, router, and default gateway
 
 # Network Configurations on vCenter
-To do this lab, I had to change the configuration of my VM to assign the first network adapter to WAN and the second to LAN. I achieved this by going to Actions > Edit Settings... > Virtual Hardware. Then, I changed Network Adapter 1 to WAN and added a new device (Network Adapter 2) and set it to LAN. This was done on my fw01 VM.
+To do this lab, I had to change the configuration of my VM to assign the first network adapter to WAN and the second to LAN. I achieved this by going to Actions > Edit Settings... > Virtual Hardware. Then, I changed Network Adapter 1 to WAN and added a new device (Network Adapter 2) and set it to LAN. This was done on my fw01 VM. This is cabling.
 
 ![VM configuration](https://github.com/user-attachments/assets/ca961d17-f184-4baf-86ca-0ec783007fbc)
 
