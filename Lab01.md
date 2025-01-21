@@ -1,5 +1,5 @@
 # Lab Summary
-In this lab, we were introduced to VMware Vsphere, and began to make a small enterprise network. This lab focused specifically on configuring my network's LAN to make it unique to my own personally configured Windows 10 workstation. As well as this, we configured the workstation to access the internet via firewall, specifically pfSense.
+In this lab, we were introduced to VMware Vsphere, and began to make a small enterprise network. This will make the foundations of what will be needed in future labs. This lab focused specifically on configuring my network's LAN to make it unique to my own personally configured Windows 10 workstation. As well as this, we configured the workstation to access the internet via firewall, specifically pfSense.
 
 # Important Terms
 * WAN: Wide Area Network, connects smaller networks (ex LANs)
@@ -60,7 +60,7 @@ I want to check the network configuration and make any changes if needed. This i
 
 Lastly, to complete the setup of my firewall, I need to adjust the settings from my browser to allow the connection to work. I navigated to the LAN IP address (10.0.5.2) in my browser and logged into pfSense.
 
-> USER: admin   PASS: workstation
+> **USER**: admin   **PASS**: workstation
 
 I made the following changes to the configuration of my firewall:
 
@@ -79,5 +79,7 @@ This concludes the work for the lab!
 
 # Important Notes
 - It is very important to check the MAC addresses match up, as this signifies a cabled network
-- Configuring the firewall is vital as it acts as a gateway. The firewall is responsible for providing routing services between my LAN and the class's WAN.
+- Configuring the firewall is vital as it acts as a gateway. The firewall is responsible for providing routing services between the shared class WAN and my personal LAN.
 - I need to make an administrative account to complete this lab and (most likely) future labs.
+- Make sure to log off and on after changes are made to the user's account
+- -loc means local admin account
