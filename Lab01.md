@@ -81,5 +81,3 @@ This concludes the work for the lab!
 - It is very important to check the MAC addresses match up, as this signifies a cabled network
 - Configuring the firewall is vital as it acts as a gateway. The firewall is responsible for providing routing services between my LAN and the class's WAN.
 - I need to make an administrative account to complete this lab and (most likely) future labs.
-
-Make sure you include at least three tech terms from the lecture or lab which were interesting, and expand on them (background, new features/directions, pros/cons, etc.), and reference creditable sources you used.
