@@ -51,11 +51,12 @@ It is important to check that my hostname has been set and that I have external 
 ### Installing the ADDS Role
 In Server Manager, I navigated to the Manage menu -> Add Roles and Features. The configuration is default except for the following:
 
-- Select ADDS -> Add Features -> Pick AD DS
+- Select ADDS -> Add Features
 - Choose restart destination server option -> select yes
 > This will also take forever
 
 ### Promotion
+Before doing anything, I made sure my AD was named "AD01-LAURA" and my wks was named "WKS01-LAURA."
 The server needs to configured to be the primary domain controller for my domain, laura.local. To do this, I clicked the link, "Promote this server to a domain controller." PLEASE make sure you have the host name correctly set before doing this.
 
 Next, I created a new forest. I named it laura.local. I entered a DSRM password, which will be used to recover my directory if something goes wrong.
