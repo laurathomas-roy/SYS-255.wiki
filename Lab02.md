@@ -74,7 +74,9 @@ The next step is adding a DNS record. We currently cannot access fw01 by name, b
 
 Next, I need to find/expand the forward lookup zone for my new domain, laura.local. I right click and select New Host (A or AAAA name) from the DNS manager. Next, add a reference to fw01, clicking "Create associated (PTR) record." Now, I am able to resolve a host by its hostname. However, I cannot do the opposite. I do this by creating a reverse lookup zone.
 
-To add a reverse primary lookup for all IP addresses in the 10.0.5.0/24, I selected "New Zone..." when right-clicking
+To add a reverse primary lookup for all IP addresses in the 10.0.5.0/24, I selected "New Zone..." when right-clicking Reverse Lookup Zones (in DNS Manager). Next, I create a new PTR record by `!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+
+
 
 
 ### Create Named Domain Users on ad01
