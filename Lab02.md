@@ -2,14 +2,14 @@
 In this lab, we configured a system on a Windows Server 2019 VM that is able to provide Domain Name and Active Directory Services for our 10.0.5.0/24 network.
 
 # Important Terms
-* **DNS:**
-* **domain controller:**
-* **domain administrator:**
-* **forest:**
-* **DSRM (Directory Services Restore Mode):**
-* **TLD (top level domain):**
+* **DNS:** a system that translates domain names into IP addresses
+* **domain controller:** server that manages a network's security and identity
+* **domain administrator:** user who manages and controls a network domain's settings
+* **forest:** logical container in an Active Directory configuration that contains domains, users, computers, and group policies
+* **DSRM (Directory Services Restore Mode):** boot mode for Windows Server domain controllers that allows administrators to repair and restore Active Directory (AD)
+* **TLD (top level domain):** one of the domains at the highest level in the hierarchical Domain Name System of the Internet after the root domain
 * **PTR (pointer) record:** a type of DNS record that translates an IP address into a domain name
-* **Forward Lookup Zone:** 
+* **Forward Lookup Zone:** part of a Domain Name System (DNS) server that maps domain names to IP addresses
 
 # Lab Procedure
 > Before starting the lab, make sure I can ping the default gateway(fw01) @ 10.0.5.2. If I can't, I know something isn't configured correctly and I need to fix it before moving on.
