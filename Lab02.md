@@ -42,10 +42,6 @@ I can either begin the configuration changes in the Local Server Manager or via 
 - **Computer Name:** ad01-laura
 > This reboot will take forever. Do something else while waiting!
 
-After rebooting, the Local Server Settings Screen should look like this:
-
-`PICTURE!!!!!!!!!!!!!!!!!!!!!!!!`
-
 It is important to check that my hostname has been set and that I have external connectivity. I can check this by running commands in the terminal, such as `whoami` or `ping google.com`. 
 
 ### Installing the ADDS Role
@@ -75,22 +71,20 @@ The next step is adding a DNS record. We currently cannot access fw01 by name, b
 
 Next, I need to find/expand the forward lookup zone for my new domain, laura.local. I right click and select New Host (A or AAAA name) from the DNS manager. Next, add a reference to fw01, clicking "Create associated (PTR) record." Now, I am able to resolve a host by its hostname. However, I cannot do the opposite. I do this by creating a reverse lookup zone.
 
-To add a reverse primary lookup for all IP addresses in the 10.0.5.0/24, I selected "New Zone..." when right-clicking Reverse Lookup Zones (in DNS Manager). Next, I create a new PTR record by `!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!`
+To add a reverse primary lookup for all IP addresses in the 10.0.5.0/24, I selected "New Zone..." when right-clicking Reverse Lookup Zones (in DNS Manager). New PTRs for the fw01 and ad01 should be in the reverse lookup zone, but I was unable to complete this step due to not having access to vCenter.
 
+Creating Named Domain Users was next on ad01. In the AD, I created laura.thomas-roy-adm and laura.thomas-roy. Adm was added to the **Domain Admins** group.
 
+![{new users}](https://github.com/user-attachments/assets/9b538c13-8335-4766-840f-b4ae452b0166)
 
+Lastly, I set my wks01's DNS to the AD's address, which should be 10.0.5.5 (different when I did the lab). Once this is done, I can try and ping by hostname and domain.
 
-### Create Named Domain Users on ad01
+This step allowed me to finish the lab by joining WKS01 to my new domain. I went to the control panel > System > System Properties > Change... and made wks01-laura a member of laura.local domain. I was prompted to enter my adm user and password, and then I successfully added it to the laura domain!
 
-
-### Prepping wks01 to Join laura.local
-
-
-### Joining wks01 to my New Domain
-
-
-
-
+This lab had a lot of challenges, as we lost access to vCenter so some capabilities of the lab were unable to be accomplished. I did not have access to fw01, and we did not have a network connection outside of host-only.
 
 # Important Notes
-- 
+- Before starting the lab, make sure I can ping the default gateway(fw01) @ 10.0.5.2. If I can't, I know something isn't configured correctly and I need to fix it before moving on.
+- Make a STRONG password and remember it!!! If forgotten, it is a PAIN to set back up! It will end up being the Domain Administrator's password later.
+- Reboots will take forever. Do something else while waiting!
+- The difference between the two accounts is that Domain Admins have power over everything within AD domain, Local Admins have power over everything within a singular installed OS. NOT within AD.
