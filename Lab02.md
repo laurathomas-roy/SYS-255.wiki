@@ -19,12 +19,7 @@ The first thing to do for this lab is to edit the VM properties for ad01. Such c
 
 ![Config Settings](https://github.com/user-attachments/assets/6666d083-50c3-4e22-a458-d4cdce94eddf)
 
-`!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!` 
-
-Once these are done, I can move onto starting the VM and configuring Server 2019.
-> It's important to read and plan what I'm doing in the lab before I do anything! This will keep me from making silly mistakes.
-
-For setting up, I will use the default settings with the following exceptions:
+Once these are done, I can move onto starting the VM and configuring Server 2019. For setting up, I will use the default settings with the following exceptions:
 - Product Key -> do this later
 - Administrator Password
 > Make a STRONG password and remember it!!! If forgotten, it is a PAIN to set back up! It will end up being the Domain Administrator's password later.
@@ -73,15 +68,19 @@ Next, I need to find/expand the forward lookup zone for my new domain, laura.loc
 
 To add a reverse primary lookup for all IP addresses in the 10.0.5.0/24, I selected "New Zone..." when right-clicking Reverse Lookup Zones (in DNS Manager). New PTRs for the fw01 and ad01 should be in the reverse lookup zone, but I was unable to complete this step due to not having access to vCenter.
 
+To make sure the PTRs were properly created, I went back into the forward lookup zone and unapplied/reapplied the PTR record. I can check my success by looking for the entries in the reverse lookup zones.
+
 Creating Named Domain Users was next on ad01. In the AD, I created laura.thomas-roy-adm and laura.thomas-roy. Adm was added to the **Domain Admins** group.
 
 ![{new users}](https://github.com/user-attachments/assets/9b538c13-8335-4766-840f-b4ae452b0166)
 
-Lastly, I set my wks01's DNS to the AD's address, which should be 10.0.5.5 (different when I did the lab). Once this is done, I can try and ping by hostname and domain.
+Lastly, I set my wks01's DNS to the AD's address, which should be 10.0.5.5. Once this is done, I can try and ping by hostname and domain.
 
 This step allowed me to finish the lab by joining WKS01 to my new domain. I went to the control panel > System > System Properties > Change... and made wks01-laura a member of laura.local domain. I was prompted to enter my adm user and password, and then I successfully added it to the laura domain!
 
 This lab had a lot of challenges, as we lost access to vCenter so some capabilities of the lab were unable to be accomplished. I did not have access to fw01, and we did not have a network connection outside of host-only.
+
+Edit: I did the lab again once we gained back access to our VMs on vsphere. It went well, and the only problems I ran into came from waiting around for reboots/installations.
 
 # Important Notes
 - Before starting the lab, make sure I can ping the default gateway(fw01) @ 10.0.5.2. If I can't, I know something isn't configured correctly and I need to fix it before moving on.
