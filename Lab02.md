@@ -75,6 +75,7 @@ Creating Named Domain Users was next on ad01. In the AD, I created laura.thomas-
 ![{new users}](https://github.com/user-attachments/assets/9b538c13-8335-4766-840f-b4ae452b0166)
 
 Lastly, I set my wks01's DNS to the AD's address, which should be 10.0.5.5. Once this is done, I can try and ping by hostname and domain.
+> MAKE SURE YOU DO THIS. I can run into many problems if the new system trying to join the domain doesn't refer to the domain's DNS server.
 
 This step allowed me to finish the lab by joining WKS01 to my new domain. I went to the control panel > System > System Properties > Change... and made wks01-laura a member of laura.local domain. I was prompted to enter my adm user and password, and then I successfully added it to the laura domain!
 
@@ -87,3 +88,4 @@ Edit: I did the lab again once we gained back access to our VMs on vsphere. It w
 - Make a STRONG password and remember it!!! If forgotten, it is a PAIN to set back up! It will end up being the Domain Administrator's password later.
 - Reboots will take forever. Do something else while waiting!
 - The difference between the two accounts is that Domain Admins have power over everything within AD domain, Local Admins have power over everything within a singular installed OS. NOT within AD.
+- Make sure you refer to the domain's DNS server when joining laura.local!! Set wks01's DNS to 10.0.5.5 (ad01's address).
