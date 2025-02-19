@@ -85,8 +85,20 @@ I moved on to starting a successful SSH session on wks01-laura. This was done as
 
 > make sure you're logged in as your admin account during this!
 
+### History
+
+The last part of this lab was a lot more exploration, as we looked at how to see our command histories. This can be done with `history | head -n 10` to show my first ten commands recorded in my history file:
+
+![history cmd](https://github.com/user-attachments/assets/a1212a37-282d-46c9-b38f-c32af761a24b)
+
+I am able to get a better look at my history file by running `cat .bash_history`. To clear the history, I can use `history -c`.
+
+ A security concern of the history file is that it is able to contain sensitive information, such as passwords, as it records anything that is entered into the command line. This means an attacker could potentially grab hold of your sensitive information. However, with this file you are able to easily and efficiently obtain previously used commands from the terminal without hassle. This makes for a much better user experience, as well as an easier method of troubleshooting issues.
+
 # Important Notes
-- 
+- I can use the arrow keys/tab/enter to navigate the nmtui interface.
+- I MUST make sure that the \<Automatic\> setting next to "IPv4 CONFIGURATION" is set to \<Manual\> instead. If I don't do this, my network connectivity will not work.
+- Make sure you're logged in as your admin account while sshing into dhcp01-laura.
 
 # New Linux Commands
 * **mv**: moves/renames files
