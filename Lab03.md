@@ -12,7 +12,7 @@ In this lab, we configured RockyOS, our dhcp01 VM. We also learned of basic Linu
 * **pwd**: shows present working directory
 * **cd**: change directory
 * **cd ..**: navigate to previous directory
-* **cd ~**: navigates to home directory
+* **cd \~**: navigates to home directory
 * **ls -l**: long listing of files/directories
 * **ls -la**: shows hidden files
 * **man (cmd)**: displays manual page for given commands
