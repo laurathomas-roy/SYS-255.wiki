@@ -6,6 +6,7 @@ Welcome to my SYS-255 wiki!
 * [[Lab01]]
 * [[Lab02]]
 * [[Lab03]]
+* [[Lab04]]
 
 # Assignments
 * [[A Deeper Look at DNS]]
