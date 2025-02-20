@@ -27,6 +27,23 @@ Here’s a screenshot of the reply code from my laura_abc.edu lookup:
 ![laura_abc.edu lookup](https://github.com/user-attachments/assets/e074b30b-9f25-4b81-828b-8a1caebf6e0d)
 
 
+**6. For use case 2, provide a screenshot showing the Answer's section of the DNS response for the fw01-laura query.**
+
+Here’s a screenshot of the Answers section of the DNS response for my fw01-laura query:
+
+![Answers DNS](https://github.com/user-attachments/assets/7bdc94e3-0b29-4c8e-8ace-4775f826b682)
+
+
+**7. For use case 3, what server responds to the dns request for champlain.edu, & is it authoritative?**
+
+For use case 3, the server that responds to the DNS request for champlain.edu is champlain.edu. It is not authoritative.
+
+
+**8. What are the different types of DNS Records?  Provide a brief description of each in your own words. There are dozens of DNS record types, so discuss the more common ones (< 10 of them) but more than (CNAME,A,PTR) discussed in class.**
+
+![DNS record types](https://github.com/user-attachments/assets/a4451a39-4ace-4203-b038-05bc9adfd685)
+
+
 
 
 
