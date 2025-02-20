@@ -7,6 +7,10 @@ Welcome to my SYS-255 wiki!
 * [[Lab02]]
 * [[Lab03]]
 * [[Lab04]]
+* [[Lab05]]
 
 # Assignments
 * [[A Deeper Look at DNS]]
+* [[Linux Assignment]]
+* [[Linux File Permissions]]
+* [[Securing SSH]]
