@@ -11,3 +11,22 @@ DNS uses two protocols, TCP and UDP. DNS switches to TCP when it is needed, but 
 **3. Figure out how to create a display filter showing only DNS traffic, provide a screenshot that shows at least six DNS packets.**
 
 Here is a screenshot of my filtered wireshark capture, in which I typed dns in the filter box to only show DNS traffic:
+
+![DNS capture](https://github.com/user-attachments/assets/24578214-d322-4cf9-a5a6-8d29236b4ea5)
+
+
+**4. For use case 1, what are the authoritative name servers for the .edu top level domain?**
+
+For use case 1, the authoritative name server for the .edu TLD is a.edu-servers.net.
+
+
+**5. For use case 1, Provide a screenshot that shows the reply code from your .edu lookup (note this will be part of the flags field)**
+
+Here’s a screenshot of the reply code from my laura_abc.edu lookup:
+
+![laura_abc.edu lookup](https://github.com/user-attachments/assets/e074b30b-9f25-4b81-828b-8a1caebf6e0d)
+
+
+
+
+
