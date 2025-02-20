@@ -1,8 +1,4 @@
-# DHCP
-
-# Linux Lab
-In this lab, we configured RockyOS, our dhcp01 VM. We also learned of basic Linux commands and how to utilize them.
-
+# DHCP Lab
 # Important Terms
 * **
 
