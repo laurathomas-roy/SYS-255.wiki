@@ -94,3 +94,7 @@ From this, I could check if the policy was properly enforced by logging out:
 ![deliverable3](https://github.com/user-attachments/assets/748bd9e0-417f-4556-80c9-ca521176e205)
 
 **This concludes my work for this lab!**
+
+## Midterm Preparation
+
+Create a detailed plan of how to prepare for next week’s assessment. This plan should include a Current Network Diagram (example tool: https://app.diagrams.net) containing at least devices, hostnames, IPs, services, and “cabling”.
