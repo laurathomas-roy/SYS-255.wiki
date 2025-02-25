@@ -81,7 +81,16 @@ To see if my policy worked, I logged in as alice and ran gpresult /r. I both did
 
 ![deliverable1](https://github.com/user-attachments/assets/611c6ed9-1d47-4ecc-9cc0-edaa146f7a21)
 
+I created another GPO within SYS255\Computers OU called DisableLastLogin. The point of this GPO is to remove the ability to see the previously logged-in users. The Security Filter on the policy will be applied to Domain Computers. I edited the policy so the "Do not display last user name" is enabled.
 
+![disable policy](https://github.com/user-attachments/assets/b1913dcc-a8a2-4145-9a09-9ddbe932227f)
 
-# Important Notes
-- 
+Once enabled, I went to an elevated command prompt and typed `gpupdate /force` and `gpresult /scope computer /r`.
+
+![deliverable2](https://github.com/user-attachments/assets/104d7158-4f62-41ce-b34a-69c4a3dab75c)
+
+From this, I could check if the policy was properly enforced by logging out:
+
+![deliverable3](https://github.com/user-attachments/assets/748bd9e0-417f-4556-80c9-ca521176e205)
+
+**This concludes my work for this lab!**
