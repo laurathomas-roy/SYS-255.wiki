@@ -8,6 +8,7 @@ Welcome to my SYS-255 wiki!
 * [[Lab03]]
 * [[Lab04]]
 * [[Lab05]]
+* [[Lab06]]
 
 # Assignments
 * [[A Deeper Look at DNS]]
