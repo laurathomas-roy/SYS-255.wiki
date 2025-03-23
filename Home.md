@@ -2,29 +2,29 @@ Welcome to my SYS-255 wiki!
 
 **Note: This wiki exists solely for notetaking purposes. Some sections may be paraphrased or inserted in from class assignments, lectures, and materials from Champlain College, as well as online sources, documents, and personal notes.**
 
-# Module 01: Course Overview and Lab Prep
+## Module 01: Course Overview and Lab Prep
 * [[Lab01]]
 
-# Module 02: DNS and the ADDS Role
+## Module 02: DNS and the ADDS Role
 * [[Lab02]]
 * [[A Deeper Look at DNS]]
 
-# Module 03: Linux
+## Module 03: Linux
 * [[Lab03]]
 * [[Linux Assignment]]
 
-# Module 04: DHCP
+## Module 04: DHCP
 * [[Lab04]]
 * [[Linux File Permissions]]
 * [[Securing SSH]]
 
-# Module 05: ADDS
+## Module 05: ADDS
 * [[Lab05]]
 
-# Module 07: Server Core and File Services
+## Module 07: Server Core and File Services
 * [[Lab06]]
 
-# Module 08: Apache
+## Module 08: Apache
 * [[Lab07]]
 * [[Apache Logging]]
 * [[DHCP is Down!]]
