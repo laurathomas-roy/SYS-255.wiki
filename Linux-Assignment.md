@@ -45,11 +45,20 @@
 - To set a static IP address on RockyOS, I first type **nmtui** to get that interface. From there, I am able to edit the connection. I changed the IPv4 addresses to manual and typed in the given configuration (IP address, gateway, DNS server, search domains, subnet masks). Next, I can set the hostname (dhcp01-laura). Lastly, I exit the interface and restart the network **(systemctl restart network)**. This should configure the IP address. 
 - [[Lab03]] 
 
+**#9: What is a shell in Linux?**
+- A shell is a CLI that makes you able to interact with the operating system by utilizing commands. 
 
+**#10: What is the difference between su and sudo -i?**
+- Sudo su allows you to elevate your user permissions for the entirety of your session. Sudo -i allows you to run a few commands with elevated privileges until you decide to go back to previous privileges (command **exit**).
 
+**#11: You know parts of the command you want to use to accomplish something, yet need to know more about the command and what options there are first. Where can you look in Linux to find additional information about a specific command?**
+- To find more information about a specific command, you can use the **man** command. This is a manual which gives information about how to use a command with all its different flags.
 
+![man cmd](https://github.com/user-attachments/assets/87dcc0ea-dc4a-4e54-8b79-698981426073)
 
+**#12: What command would you use (be specific) to find out who is logged into the computer right now?**
+- The command used to see who is logged into the computer right now is **whoami**.
 
+![whoami cmd](https://github.com/user-attachments/assets/6f524499-f415-4b21-b09b-86d63a79737b)
 
-
-
+**This concludes my work for this assignment!**
