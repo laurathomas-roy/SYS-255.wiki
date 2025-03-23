@@ -4,6 +4,7 @@ Welcome to my SYS-255 wiki!
 
 ## Module 01: Course Overview and Lab Prep
 * [[Lab01]]
+* [[DNS Quiz]]
 
 ## Module 02: DNS and the ADDS Role
 * [[Lab02]]
@@ -12,14 +13,17 @@ Welcome to my SYS-255 wiki!
 ## Module 03: Linux
 * [[Lab03]]
 * [[Linux Assignment]]
+* [[ADDS+DNS Quiz]]
 
 ## Module 04: DHCP
 * [[Lab04]]
 * [[Linux File Permissions]]
 * [[Securing SSH]]
+* [[DHCP Quiz]]
 
 ## Module 05: ADDS
 * [[Lab05]]
+* [[AD DS and Group Policy]]
 
 ## Module 07: Server Core and File Services
 * [[Lab06]]
