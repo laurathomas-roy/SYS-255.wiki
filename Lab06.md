@@ -73,21 +73,21 @@ Now, I want to navigate to **Active Directory Users and Computers** to create a 
 
 ![image](https://github.com/user-attachments/assets/b7d23697-9249-4fd2-9d86-f78d7a67e2f8)
 
-I added Bob and Alice to the Users OU:
-
 ![image](https://github.com/user-attachments/assets/0288a493-21bd-4ffd-9c98-05ad4df5560a)
 
-I added the Sales-Users group to the Groups OU:
+I added Bob and Alice to the Users OU:
 
 ![image](https://github.com/user-attachments/assets/d3ae0545-1bfd-4cbf-9a3c-02f2878e8adb)
 
-Lastly, I added Alice to the Sales-Users group:
+I added the Sales-Users group to the Groups OU:
 
 ![image](https://github.com/user-attachments/assets/0eb037ac-f0ce-4838-9852-0b1a698bf129)
 
-
+Lastly, I added Alice to the Sales-Users group:
 
 ![image](https://github.com/user-attachments/assets/903b9672-3be8-438d-ada1-4ef44c342c68)
+
+
 
 ![image](https://github.com/user-attachments/assets/a6c4da55-ee62-4fe1-b89b-46720835697e)
 
