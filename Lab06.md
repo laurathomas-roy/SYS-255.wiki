@@ -63,25 +63,29 @@ Switching over to ad01-laura, I want to navigate to the Add Roles and Features W
 
 By right-clicking on All Servers > Add servers, I can find fs01 and select it. It should appear under my all servers. 
 
-
-
-
-
-
-
 ![image](https://github.com/user-attachments/assets/2962d06e-a556-4c6d-b770-8b4db587a366)
 
 ![image](https://github.com/user-attachments/assets/7a39083c-b64b-4cbf-ac6d-e646242acf38)
 
 ![image](https://github.com/user-attachments/assets/bfbf9e73-9954-4e80-ad09-33aa494f04eb)
 
+Now, I want to navigate to **Active Directory Users and Computers** to create a new OU called "SYS-255" with three sub-OUs: Computers, Users, and Groups. This is so I can create a share on the File Server with Authorized Users and Groups!
+
 ![image](https://github.com/user-attachments/assets/b7d23697-9249-4fd2-9d86-f78d7a67e2f8)
+
+I added Bob and Alice to the Users OU:
 
 ![image](https://github.com/user-attachments/assets/0288a493-21bd-4ffd-9c98-05ad4df5560a)
 
+I added the Sales-Users group to the Groups OU:
+
 ![image](https://github.com/user-attachments/assets/d3ae0545-1bfd-4cbf-9a3c-02f2878e8adb)
 
+Lastly, I added Alice to the Sales-Users group:
+
 ![image](https://github.com/user-attachments/assets/0eb037ac-f0ce-4838-9852-0b1a698bf129)
+
+
 
 ![image](https://github.com/user-attachments/assets/903b9672-3be8-438d-ada1-4ef44c342c68)
 
