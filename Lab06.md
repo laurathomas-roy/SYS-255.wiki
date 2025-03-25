@@ -1,10 +1,8 @@
 # Server Core & Remote Admin Tools Lab
 
-In this lab, we 
-
 ## Configurations thus far
 
-Domain: laura.local
+Domain: laura.local (laura.thomas-roy-adm)
 
 ad02-laura
 - 10.0.5.6/24
@@ -22,40 +20,54 @@ fs01-laura
 - 10.0.5.8/24
 - admin name: Administrator
 
-
-
-
 # Important Terms
 * **
 
-
 > definitions taken from the internet, not my words!!!!
 # Important Commands
-* **
+* **sconfig**: pulls up server configuration window
 
 
 # Lab Procedure
+
+I started this lab by booting up the file server VM. I am greeted by this interface:
+
 ![image](https://github.com/user-attachments/assets/122ee6ab-48cf-4b78-ab34-1f57a18c2ece)
+
+I sign in, creating an Administrator password.
 
 ![image](https://github.com/user-attachments/assets/b0012ada-f574-4531-937e-5b3be0ec02b7)
 
+Once signed in, I can use the `sconfig` command to access the Server Configuration window. In here, I:
+- Select **Option 1** to change my domain to laura.local
+- Select **Option 2** to change the computer name to fs01-laura
+- Select **Option 8** to change the network settings as such: 
+
+![image](https://github.com/user-attachments/assets/6955a977-35e2-4957-87d2-2832bd9b426c)
+
 ![image](https://github.com/user-attachments/assets/d4393571-9ef2-457e-b6de-d0b55e408478)
 
-![image](https://github.com/user-attachments/assets/a63f6533-c52f-45d2-add7-674f82c46f2f)
+>As well as this, I change the preferred DNS server to 10.0.5.6.
 
-![image](https://github.com/user-attachments/assets/d1b27ef2-d95f-43c8-867f-c291fcd884dd)
-
-![image](https://github.com/user-attachments/assets/31f52fa7-b8fe-4047-9c7f-7ae0fec3c19d)
-
-![image](https://github.com/user-attachments/assets/6c09bd56-9c4a-46a3-82bd-2903cb419733)
-
-![image](https://github.com/user-attachments/assets/851e2c5f-b390-4d9f-9859-a4a22e0a395f)
+Now, I can login as the domain admin, as the domain should be joined. 
 
 ![image](https://github.com/user-attachments/assets/082f3087-ccf4-44bc-ae4e-e0913698be01)
+
+Switching over to ad01-laura, I want to navigate to the Add Roles and Features Wizard and install **File Server Resource Manager Tools**.
+
+> Active Directory > Server Manager > Manage > Add Roles and Features
 
 ![image](https://github.com/user-attachments/assets/9df8b8c2-0cc5-4610-bb73-ac402592fe5c)
 
 ![image](https://github.com/user-attachments/assets/1bb9c8e9-79db-4e87-a9ab-c7e9e0cd4f50)
+
+By right-clicking on All Servers > Add servers, I can find fs01 and select it. It should appear under my all servers. 
+
+
+
+
+
+
 
 ![image](https://github.com/user-attachments/assets/2962d06e-a556-4c6d-b770-8b4db587a366)
 
