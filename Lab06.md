@@ -69,6 +69,8 @@ By right-clicking on All Servers > Add servers, I can find fs01 and select it. I
 
 ![image](https://github.com/user-attachments/assets/bfbf9e73-9954-4e80-ad09-33aa494f04eb)
 
+### Creating SYS-255 OU
+
 Now, I want to navigate to **Active Directory Users and Computers** to create a new OU called "SYS-255" with three sub-OUs: Computers, Users, and Groups. This is so I can create a share on the File Server with Authorized Users and Groups!
 
 ![image](https://github.com/user-attachments/assets/b7d23697-9249-4fd2-9d86-f78d7a67e2f8)
@@ -87,7 +89,7 @@ Lastly, I added Alice to the Sales-Users group:
 
 ![image](https://github.com/user-attachments/assets/903b9672-3be8-438d-ada1-4ef44c342c68)
 
-
+### Adding RSAT
 
 ![image](https://github.com/user-attachments/assets/a6c4da55-ee62-4fe1-b89b-46720835697e)
 
