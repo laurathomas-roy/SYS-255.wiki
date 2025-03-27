@@ -78,3 +78,15 @@ I configured the new scope as such:
 > yay!
 
 Now, I can test if my DHCP server works! I start by restarting wks01-laura, as this grabs the new DHCP address. Then, I run `ipconfig /release` and `ipconfig /renew` from a command prompt:
+
+![release/renew](https://github.com/user-attachments/assets/54b4ea2c-b9c7-4f3b-bb2f-62643a2fa3d4)
+
+Going back to ad01-laura, I can ensure this change was reflected by right-clicking "Scope [10.0.5.0] Office" > Display Statistics... 
+
+![display stats](https://github.com/user-attachments/assets/06000217-a74b-42ba-b500-c53d6e12afb5)
+
+Here, I can see that I have one address leased. This is my workstation! Yay!
+
+![stats](https://github.com/user-attachments/assets/26cbcefe-7d2f-485b-802c-61f8ec3f444e)
+
+**This concludes my work for this lab!**
