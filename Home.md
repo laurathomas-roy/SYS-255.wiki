@@ -26,10 +26,10 @@ Welcome to my SYS-255 wiki!
 * [[AD DS and Group Policy]]
 
 ## Module 07: Server Core and File Services
-* [[Lab06]]
+* [[Lab06]] not done yet
 
 ## Module 08: Apache
-* [[Lab07]]
+* [[Lab07]] not done yet
 * [[Apache Logging]]
 * [[DHCP is Down!]]
 
