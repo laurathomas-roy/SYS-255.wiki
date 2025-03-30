@@ -33,5 +33,8 @@ Welcome to my SYS-255 wiki!
 * [[Apache Logging]]
 * [[DHCP is Down!]]
 
+## Module 09: Bash
+* [[Lab08]] not done yet
+
 
 
