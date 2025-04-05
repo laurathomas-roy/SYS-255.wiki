@@ -36,5 +36,11 @@ Welcome to my SYS-255 wiki!
 ## Module 09: Bash
 * [[Lab08]] not done yet
 
+## Module 10: Powershell + Final Project
+* [[Lab09]] not done yet
+* [[Linux Assessment Research/Rehearsal]]
+* [[Final Project]]
 
+## Module 11: Linux Assessment
+* [[Linux Assessment]]
 
