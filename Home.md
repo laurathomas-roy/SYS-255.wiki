@@ -40,11 +40,5 @@ Welcome to my SYS-255 wiki!
 * [[Lab09]] not done yet
 * [[Linux Assessment Research/Rehearsal]]
 
-## Module 11: Linux Assessment
-* [[Linux Assessment]]
-
 ## Module 12: Automation
 * [[Lab10]] not done yet
-
-## Final
-* [[Final Project]]
